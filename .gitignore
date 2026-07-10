@@ -27,7 +27,6 @@ ipython_config.py
 *.ckpt
 *.h5
 *.onnx
-*.pkl
 *.npy
 *.npz
 data/
